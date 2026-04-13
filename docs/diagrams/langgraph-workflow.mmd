@@ -1,0 +1,10 @@
+flowchart TD
+    Start([Start]) --> Summarize[Summarize Agent\nOllama llama3.2]
+    Summarize --> Orchestrator[Orchestrator Agent]
+    Orchestrator -->|network| Network[Network Agent]
+    Orchestrator -->|compute| Compute[Compute Agent]
+    Orchestrator -->|storage| Storage[Storage Agent]
+    Network --> Build[Build Pipeline Event]
+    Compute --> Build
+    Storage --> Build
+    Build --> End([End])

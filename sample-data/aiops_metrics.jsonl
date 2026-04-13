@@ -1,0 +1,16 @@
+{"service":"checkout","latency":182.4,"error_rate":0.012,"traffic":1240,"timestamp":"2026-04-13T06:55:00Z"}
+{"service":"checkout","latency":194.8,"error_rate":0.015,"traffic":1295,"timestamp":"2026-04-13T06:56:00Z"}
+{"service":"checkout","latency":421.7,"error_rate":0.083,"traffic":1388,"timestamp":"2026-04-13T06:57:00Z"}
+{"service":"checkout","latency":438.2,"error_rate":0.091,"traffic":1412,"timestamp":"2026-04-13T06:58:00Z"}
+{"service":"payments","latency":151.1,"error_rate":0.009,"traffic":930,"timestamp":"2026-04-13T06:55:00Z"}
+{"service":"payments","latency":149.5,"error_rate":0.011,"traffic":948,"timestamp":"2026-04-13T06:56:00Z"}
+{"service":"payments","latency":158.3,"error_rate":0.013,"traffic":967,"timestamp":"2026-04-13T06:57:00Z"}
+{"service":"payments","latency":287.6,"error_rate":0.048,"traffic":1015,"timestamp":"2026-04-13T06:58:00Z"}
+{"service":"inventory","latency":98.2,"error_rate":0.004,"traffic":1675,"timestamp":"2026-04-13T06:55:00Z"}
+{"service":"inventory","latency":102.9,"error_rate":0.005,"traffic":1691,"timestamp":"2026-04-13T06:56:00Z"}
+{"service":"inventory","latency":107.1,"error_rate":0.006,"traffic":1710,"timestamp":"2026-04-13T06:57:00Z"}
+{"service":"inventory","latency":111.4,"error_rate":0.007,"traffic":1728,"timestamp":"2026-04-13T06:58:00Z"}
+{"service":"auth","latency":76.5,"error_rate":0.003,"traffic":2140,"timestamp":"2026-04-13T06:55:00Z"}
+{"service":"auth","latency":81.2,"error_rate":0.004,"traffic":2198,"timestamp":"2026-04-13T06:56:00Z"}
+{"service":"auth","latency":233.9,"error_rate":0.031,"traffic":2284,"timestamp":"2026-04-13T06:57:00Z"}
+{"service":"auth","latency":249.7,"error_rate":0.036,"traffic":2315,"timestamp":"2026-04-13T06:58:00Z"}

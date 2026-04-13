@@ -1,0 +1,31 @@
+flowchart LR
+    A[Splunk Saved Search Scheduler] --> B[Splunk REST History and Results API]
+    B --> C[FastAPI Ingestion and Pipeline Trigger]
+    C --> D[Normalization Layer]
+    D --> E[Threshold Engine and Dedupe State]
+    E --> F[LangGraph Workflow]
+
+    subgraph F1[LangGraph Agents]
+      F --> G[Summarize Agent via Ollama llama3.2]
+      G --> H[LLM Orchestrator Agent via Ollama]
+      H --> I1[Network Agent]
+      H --> I2[Compute Agent]
+      H --> I3[Storage Agent]
+      I1 --> J[Pipeline Event Builder]
+      I2 --> J
+      I3 --> J
+    end
+
+    J --> K[Redis Streams]
+    K --> L[WebSocket Fanout]
+    L --> M[React Control Surface]
+
+    J --> N[Alert and Signal State Store]
+    O[Operator Feedback API] --> P[PostgreSQL]
+    O --> Q[Ollama Embeddings]
+    Q --> R[pgvector in PostgreSQL]
+    R --> S[Similar Feedback Retrieval]
+    S --> O
+
+    C --> T[Health and Manual Trigger APIs]
+    T --> M
